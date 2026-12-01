@@ -32,6 +32,11 @@ I'm also the creator of [`sklearn-migrator`](https://github.com/anvaldes/sklearn
 
 I'm the lead author of **["Cost-Aware Model Selection for Text Classification: Multi-Objective Trade-offs Between Fine-Tuned Encoders and LLM Prompting in Production"](https://arxiv.org/abs/2602.06370)**, published on arXiv (cs.CL), comparing fine-tuned encoders (BERT, RoBERTa, DistilBERT) against LLMs (GPT-4o, Claude Sonnet 4.5) under a multi-objective framework (F1, latency, and cost).
 
+Code repositories for the paper:
+
+- 🧪 [Fine-tuned Encoders vs LLM Prompting](https://github.com/anvaldes/Finetuned-encoders-LLM-Prompting/tree/main) — fine-tuning and performance evaluation of all the models in the paper.
+- ☁️ [BERT Family Deploy](https://github.com/anvaldes/bert-family-deploy) — deployment on Cloud Run of all the models trained and used in the paper.
+
 ## 🌩️ Cloud Certifications
 
 <p align="center">
