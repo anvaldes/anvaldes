@@ -42,7 +42,11 @@ Code repositories for the paper:
 <p align="center">
   <img src="images/AWS_ML_C.png" alt="AWS" width="200"/>
   <img src="images/GCP_ML_C.png" alt="GCP" width="200"/>
+</p>
+
+<p align="center">
   <img src="images/Azure_AI_C.png" alt="Azure" width="200"/>
+  <img src="images/Claude_AR_C.png" alt="Azure" width="200"/>
 </p>
 
 <p align="center">
@@ -51,11 +55,15 @@ Code repositories for the paper:
 
 I hold professional certifications from all three major cloud providers:
 
-### Machine Learning & AI
+### Machine Learning
 
 - 🟨 [AWS Certified Machine Learning – Specialty](https://www.credly.com/badges/1e3275e2-d697-4990-86c6-747d9381afbd/public_url)
 - 🟥 [Google Cloud Professional Machine Learning Engineer](https://www.credly.com/badges/3db1493e-cd2a-4af9-ae30-94cced9c5922/public_url)
+
+### Artificial Intelligence
+
 - 🟦 [Microsoft Azure AI Engineer Associate](https://learn.microsoft.com/api/credentials/share/es-mx/AlbertoAndrsValdsGonzlez-3252/A7E0820F404909B7?sharingId=155C173A91C1B5E3)
+- 🟧 [Claude Architect Foundations](https://www.credly.com/badges/db59d2c4-cae5-42e8-838a-605ce70accea/public_url)
 
 ### Architect
 
