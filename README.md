@@ -57,7 +57,7 @@ I hold professional certifications from all three major cloud providers:
 
 ### Machine Learning
 
-- 🟨 [AWS Certified Machine Learning – Specialty](https://www.credly.com/badges/1e3275e2-d697-4990-86c6-747d9381afbd/public_url)
+- 🟨 [AWS Certified Machine Learning Specialty](https://www.credly.com/badges/1e3275e2-d697-4990-86c6-747d9381afbd/public_url)
 - 🟥 [Google Cloud Professional Machine Learning Engineer](https://www.credly.com/badges/3db1493e-cd2a-4af9-ae30-94cced9c5922/public_url)
 
 ### Artificial Intelligence
