@@ -53,7 +53,7 @@ Code repositories for the paper:
   <img src="images/GCP_AR_C.png" alt="GCP" width="200"/>
 </p>
 
-I hold professional certifications from all three major cloud providers:
+I hold professional certifications from all three major cloud providers, plus Anthropic:
 
 ### Machine Learning
 
